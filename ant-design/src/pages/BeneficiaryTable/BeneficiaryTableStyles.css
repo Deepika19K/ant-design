@@ -1,0 +1,115 @@
+.custom-table .ant-table-thead > tr > th {
+  background: #F7F7F7;
+  font-weight: 500;
+  font-size: 12px;
+  color: #00000099;
+}
+.custom-table .ant-checkbox{
+  height:20px ;
+  width:20px; 
+  border:2px solid #00000066 ;
+  background-color:#FFFFFF;
+  border-radius: 2px;
+}
+.custom-table .ant-checkbox-checked {
+  background-color: #3857FF;
+  border: none;
+}
+.custom-table .ant-table-row-selected {
+  background: #FFFFFF ;
+}
+.custom-select{
+  gap:4px;
+  padding:4px 10px;
+  border-radius:100px;
+  border:1px solid #DDDDDD;
+}
+.custom-select .ant-select-placeholder {
+  color:#00000099;
+  font-size:14px;
+  font-weight:500 
+}
+.ant-table-tbody > tr.ant-table-row-selected > td {
+  background: #FFFFFF !important; 
+}
+.custom-pagination .ant-pagination-item-active {
+  color: #3857FF;
+  border: 1px solid #3857FF !important;
+  font-size: 16px;
+  font-weight: 500;
+  height: 48px;
+  width: 42px;
+}
+.custom-pagination .ant-pagination-item {
+  padding: 12px 16px !important;
+  border:1px solid #DDDDDD;
+  margin: 0px;
+  border-radius: 0px;
+  height: 48px;
+  width: 42px;
+  text-align: center;
+  color: #000000DE;
+  font-size: 16px !important;
+  font-weight: 500;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.custom-pagination .ant-pagination-prev,
+.custom-pagination .ant-pagination-next {
+  padding: 12px 16px !important;
+  border:1px solid #DDDDDD;
+  margin: 0px;
+  height: 48px;
+  border-radius: 0px;
+  text-align: center;
+  color: #000000DE;
+  font-size: 16px !important;
+  font-weight: 500;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.custom-pagination .ant-pagination-prev{
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+.custom-pagination .ant-pagination-next{
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+.statBox {
+  position: relative;
+  cursor: pointer;
+  gap: 8px;
+  padding: 10px 8px;
+}
+
+.statBox.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 69px;
+  width: 100%;
+  height: 1px;
+  background-color: #3857FF;
+}
+.upload-modal .ant-modal-container {
+  padding: 0 !important;
+}
+.custom-date-picker.ant-picker {
+  height: 24px;
+  gap: 4px;
+  border-radius: 100px ;
+  border: 1px solid #DDDDDD ;
+  padding: 4px 10px !important;
+}
+.custom-date-picker .ant-picker-input input::placeholder {
+  color: #00000099;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+
+
+

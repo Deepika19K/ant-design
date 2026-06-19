@@ -1,0 +1,50 @@
+{
+  "curing_maker": {
+    "corporateCrn": "100012028",
+    "userCrn": "100012030",
+    "password": "1234",
+    "userRoles": ["MAKER"]
+  },
+
+  "curing_checker": {
+    "corporateCrn": "100012028",
+    "userCrn": "100012030",
+    "password": "1234",
+    "userRoles": ["CHECKER"]
+  },
+
+  "curing_viewer": {
+    "corporateCrn": "KOTAKBANK",
+    "userCrn": "kxt85114",
+    "password": "1234",
+    "userRoles": ["VIEWER"]
+  },
+
+  "curing_checker2": {
+    "corporateCrn": "KOTAKBANK",
+    "userCrn": "kxt85115",
+    "password": "1234",
+    "userRoles": ["CHECKER"]
+  },
+
+  "crm_maker": {
+    "corporateCrn": "KOTAKBANK",
+    "userCrn": "kxt85116",
+    "password": "1234",
+    "userRoles": ["MAKER"]
+  },
+
+  "crm_checker": {
+    "corporateCrn": "KOTAKBANK",
+    "userCrn": "kxt85117",
+    "password": "1234",
+    "userRoles": ["CHECKER"]
+  },
+
+  "crm_viewer": {
+    "corporateCrn": "KOTAKBANK",
+    "userCrn": "kxt85118",
+    "password": "1234",
+    "userRoles": ["VIEWER"]
+  }
+}
